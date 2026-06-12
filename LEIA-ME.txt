@@ -1,0 +1,9 @@
+Projeto limpo para GitHub Pages/Netlify.
+
+Envie para a raiz do repositório somente:
+- index.html
+- script.js
+- style.css
+- assets/
+
+Não envie ZIP, pasta 'ativos' ou arquivo 'estilo.css'.
